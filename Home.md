@@ -1,0 +1,2 @@
+Welcome to the Delhi-Metro-Management-System wiki!
+The objective of this project is to develop a simplified Delhi Metro Management System using C language, which simulates essential functionalities of a metro system such as login, balance management, fare calculation, and ticket booking. This project uses basic programming concepts like loops, arrays, conditional statements, structures, patterns and functions making it a user-friendly mini-project.
